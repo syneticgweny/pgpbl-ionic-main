@@ -1,0 +1,19 @@
+.splash-section {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d3f0fa; /* Light background color */
+  flex-direction: column;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 20px;
+}
+
+small {
+  margin-top: 20px;
+  color: #6c757d; /* Subtle text color */
+}
